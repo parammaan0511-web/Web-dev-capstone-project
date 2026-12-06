@@ -1,6 +1,3 @@
-/* =========================================
-   CSS Variables & Base Reset
-   ========================================= */
 :root {
   --color-primary: #2563eb;
   --color-primary-dark: #1d4ed8;
@@ -62,7 +59,6 @@ ul {
   list-style: none;
 }
 
-/* Accessibility Utilities */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -94,7 +90,6 @@ ul {
   margin: 0 auto;
 }
 
-/* Buttons */
 .btn {
   display: inline-block;
   padding: 0.65rem 1.35rem;
@@ -131,9 +126,6 @@ ul {
   width: 100%;
 }
 
-/* =========================================
-   Header & Navigation (Flexbox)
-   ========================================= */
 .site-header {
   position: sticky;
   top: 0;
@@ -208,9 +200,6 @@ ul {
   gap: 0.65rem;
 }
 
-/* =========================================
-   Hero Section + Keyframe Animation
-   ========================================= */
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -271,9 +260,6 @@ ul {
   outline: 2px solid var(--color-primary);
 }
 
-/* =========================================
-   Sections & Headings
-   ========================================= */
 .section {
   padding: var(--space-lg) 0;
 }
@@ -289,9 +275,6 @@ ul {
   margin-bottom: 2rem;
 }
 
-/* =========================================
-   Popular Categories (CSS Grid)
-   ========================================= */
 .categories-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -325,9 +308,6 @@ ul {
   font-weight: 600;
 }
 
-/* =========================================
-   Featured Courses + Filters (Flex + Grid)
-   ========================================= */
 .courses-header {
   display: flex;
   align-items: center;
@@ -441,9 +421,6 @@ ul {
   color: var(--color-text);
 }
 
-/* =========================================
-   Testimonials (CSS Grid)
-   ========================================= */
 .testimonials-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -481,9 +458,6 @@ ul {
   color: var(--color-text-muted);
 }
 
-/* =========================================
-   Pricing (CSS Grid)
-   ========================================= */
 .pricing-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -553,9 +527,6 @@ ul {
   font-weight: 700;
 }
 
-/* =========================================
-   Contact Form (CSS Grid)
-   ========================================= */
 .contact-wrapper {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
@@ -614,9 +585,6 @@ ul {
   outline: 2px solid var(--color-primary);
 }
 
-/* =========================================
-   Footer (Flexbox)
-   ========================================= */
 .site-footer {
   background: #0f172a;
   color: #cbd5e1;
@@ -687,11 +655,6 @@ ul {
   color: #94a3b8;
 }
 
-/* =========================================
-   Responsive Media Queries
-   ========================================= */
-
-/* Tablet / Small Laptop (<= 1024px) */
 @media (max-width: 1024px) {
   .categories-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -704,7 +667,6 @@ ul {
   }
 }
 
-/* Tablet & Below (<= 768px): Stack Header & Single-Column Grids */
 @media (max-width: 768px) {
   .header-inner {
     flex-direction: column;
@@ -736,7 +698,6 @@ ul {
   }
 }
 
-/* Small Mobile (<= 480px) */
 @media (max-width: 480px) {
   html {
     font-size: 15px;
