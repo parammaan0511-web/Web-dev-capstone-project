@@ -33,11 +33,11 @@
 1. **Run Locally:**
    - Clone or download this repository:
      ```bash
-     git clone [https://github.com/parammaan0511-web/capstone-Param-Maan-lab5.git](https://github.com/parammaan0511-web/capstone-Param-Maan-lab5.git)
+     git clone [https://github.com/parammaan0511-web/Web-dev-capstone-project.git](https://github.com/parammaan0511-web/Web-dev-capstone-project.git)
      ```
-   - Open `index.html` in any modern web browser (Chrome, Edge, Firefox).
+   - Open `index.html` in any modern web browser.
 2. **Live Demo (GitHub Pages):**
-   - `https://parammaan0511-web.github.io/capstone-Param-Maan-lab5/`
+   - `https://parammaan0511-web.github.io/Web-dev-capstone-project/`
 
 ---
 
